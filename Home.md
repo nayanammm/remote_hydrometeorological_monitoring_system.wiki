@@ -1,0 +1,1 @@
+Welcome to the remote_hydrometeorological_monitoring_system wiki!
